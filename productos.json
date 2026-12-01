@@ -184,14 +184,6 @@
     "suspendido": false
   },
   {
-    "id": 1773241016310,
-    "nombre": "CORRECTOR DE OJERAS DOBLE LABIAL Y LIQUIDO ",
-    "precio": 5000,
-    "foto": "https://i.postimg.cc/qB5nG7yr/labial.png",
-    "categoria": "MAQUILLAJES",
-    "suspendido": false
-  },
-  {
     "id": 1773241042846,
     "nombre": "BRILLO LABIAL CAPYBARA ",
     "precio": 2500,
@@ -1525,6 +1517,198 @@
     "precio": 950,
     "foto": "https://i.postimg.cc/C1pT4JzT/f4dae541-8e52-4f11-901b-c0ae6d0fdda2.jpg",
     "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796078095964,
+    "nombre": "BROCHES MARIPOSAS ACRILICAS GRANDE",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/wBf1t8tb/aec3a9ca-0821-49fd-8469-89e0878b4858.jpg",
+    "categoria": "BROCHES",
+    "suspendido": false
+  },
+  {
+    "id": 1796078156095,
+    "nombre": "BROCHES MARIPOSAS ACRILICAS MEDIANAS",
+    "precio": 1800,
+    "foto": "https://i.postimg.cc/hPLhL7zJ/904c7bfc-7d83-41c3-a068-7defa8333d6a.jpg",
+    "categoria": "BROCHES",
+    "suspendido": false
+  },
+  {
+    "id": 1796078212111,
+    "nombre": "BROCHES MARIPOSAS ACRILICAS CHICO",
+    "precio": 1400,
+    "foto": "https://i.postimg.cc/qB8pSHJV/99fe75cd-be28-4f0e-bd77-41ca2e47e0bd.jpg",
+    "categoria": "BROCHES",
+    "suspendido": false
+  },
+  {
+    "id": 1796078274015,
+    "nombre": "BROCHE ACRILICO MEDIANO COLOR PASTEL",
+    "precio": 1850,
+    "foto": "https://i.postimg.cc/15Q335CM/b77a504f-cee1-4005-82c9-d842f93bef3a.jpg",
+    "categoria": "BROCHES",
+    "suspendido": false
+  },
+  {
+    "id": 1796078323014,
+    "nombre": "PINZA DE DEPILAR COLOR METAL",
+    "precio": 1450,
+    "foto": "https://i.postimg.cc/fykj3fT9/1e98957f-e0c4-4c61-bce8-80d1de88e4fe.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796078437743,
+    "nombre": "AROS ACERO MEDIA LUNA GRUESOS",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/5NLp8pSZ/805e287d-c02a-44a6-b2c8-ca662089fef3.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078493582,
+    "nombre": "AROS ACERO BLANCO TRENSADOS ",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/YSnxtPtj/d1c9755d-796a-4576-aebd-376d79cd524a.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078564751,
+    "nombre": "AROS ACERO CON DETALLES GRUESOS",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/7Zq1046Y/a9dddc3a-33b6-48e6-b4e8-e4e9d847cbee.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078617447,
+    "nombre": "AROS ACERO MEDIANOS GRUESOS",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/mD17B2dy/f4961593-2e37-4fbf-a3a8-d9918ebbda19.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078672574,
+    "nombre": "AROS ACERO ARGOLLAS TRENSADOS SIMPLES ",
+    "precio": 3000,
+    "foto": "https://i.postimg.cc/T32mhc7t/1ea0267e-fd78-4c65-93e7-22d5c6cde5d5.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078727623,
+    "nombre": "AROS ACERO ARGOLLAS TRENSADOS GRUESOS",
+    "precio": 3000,
+    "foto": "https://i.postimg.cc/HWQ72NFM/26401c26-465e-40e3-b154-9c5fc60e034f.jpg",
+    "categoria": "AROS DE ACERO",
+    "suspendido": false
+  },
+  {
+    "id": 1796078925943,
+    "nombre": "BILLETERA MUJER DOBLE CIERRE GRANDE LISA",
+    "precio": 16500,
+    "foto": "https://i.postimg.cc/jj7jjwbC/c246ee58-29d0-47fe-99f2-c69a8bc2f3f5.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false
+  },
+  {
+    "id": 1796078981998,
+    "nombre": "BILLETERA MUJER MEDIANA DOBLE CIERRE CON TIRA",
+    "precio": 13500,
+    "foto": "https://i.postimg.cc/kGfJHWxp/c0ecf9af-0ed1-4508-9c2b-a04ab3cefb75.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079093118,
+    "nombre": "CADENAS CON AROS Y ACCESORIOS PLATEADA",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/2SPzgkZ8/dc185c97-331d-42e1-ba6a-9c06a1f29905.jpg",
+    "categoria": "ACCESORIOS DE MUJER",
+    "suspendido": false
+  },
+  {
+    "id": 1796079204621,
+    "nombre": "SCUNZI GRANDE DE TELA FINA",
+    "precio": 1800,
+    "foto": "https://i.postimg.cc/FzBtcpbL/fde3bf3c-3a97-4381-b443-9e1c8c5bc305.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false
+  },
+  {
+    "id": 1796079287768,
+    "nombre": "SET DE COLITAS Y PICOS ROSAS ",
+    "precio": 1650,
+    "foto": "https://i.postimg.cc/cC62sYqx/fb9bc35e-39c0-489d-a126-4b55db8ef5ef.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false
+  },
+  {
+    "id": 1796079428458,
+    "nombre": "BILLETERA DE HOMBRE FINA CON TARJETERO",
+    "precio": 22000,
+    "foto": "https://i.postimg.cc/63p10RpZ/d2be444f-cf0b-46d1-be94-2b42f6d3f608.jpg",
+    "categoria": "BILLETERAS HOMBRE ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079491629,
+    "nombre": "BILLETERA DE HOMBRE COMUNONE SAEZ EN CAJA",
+    "precio": 13500,
+    "foto": "https://i.postimg.cc/9F7gJcC6/244e0c1f-696f-44a8-8684-ee7e3b9b41c8.jpg",
+    "categoria": "BILLETERAS HOMBRE ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079541999,
+    "nombre": "BILLETERA DE HOMBRE CON CIERRE EN CAJA ",
+    "precio": 19500,
+    "foto": "https://i.postimg.cc/fLyBXN8g/b7d50903-c635-4ac1-bb89-cf35dd84eee8.jpg",
+    "categoria": "BILLETERAS HOMBRE ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079598984,
+    "nombre": "SET DE MAQUILLAJES X 9 PIEZAS ",
+    "precio": 4000,
+    "foto": "https://i.postimg.cc/Cx43sw4p/c504bca4-7ce8-4d3e-8471-c936911f5541.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079704043,
+    "nombre": "UÑAS POSTIZAS",
+    "precio": 2000,
+    "foto": "https://i.postimg.cc/Gp25PG2t/4773aed9-19ca-4c71-af28-4314b25e8e52.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079862581,
+    "nombre": "UÑAS POSTIZAS ",
+    "precio": 2000,
+    "foto": "https://i.postimg.cc/jjmZz1Bt/f6dd6da3-c6c0-4d96-afdf-f1597b71fcd4.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796079911416,
+    "nombre": "UÑAS POSTIZAS",
+    "precio": 2000,
+    "foto": "https://i.postimg.cc/3xwBz7Ht/9e9f3e91-4fd0-41c0-8935-bee69588259d.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false
+  },
+  {
+    "id": 1796080006746,
+    "nombre": "CORRECTOR DE OJERAS 2 EN 1 LABIAL Y LIQUIDO",
+    "precio": 5000,
+    "foto": "https://i.postimg.cc/dt5R2XTj/606ad440-36b3-4082-aa13-53747f52efee.jpg",
+    "categoria": "MAQUILLAJES",
     "suspendido": false
   }
 ]

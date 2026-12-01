@@ -658,8 +658,8 @@ let esDuenioAutenticado = urlParams.has('appsfogel') && urlParams.get('appsfogel
         // =================================================================
         async function cargarDatosIniciales() {
             try {
-                const productosGuardados = localStorage.getItem('productos_local_admin');
-                const categoriasGuardadas = localStorage.getItem('categorias_local_admin');
+                const productosGuardados = localStorage.getItem('productos_bijouterie_admin');
+                const categoriasGuardadas = localStorage.getItem('categorias_bijouterie_admin');
 
                 if (productosGuardados) {
                     productos = JSON.parse(productosGuardados);
@@ -692,8 +692,8 @@ let esDuenioAutenticado = urlParams.has('appsfogel') && urlParams.get('appsfogel
         }
 
         function guardarCambiosLocales() {
-            localStorage.setItem('productos_local_admin', JSON.stringify(productos));
-            localStorage.setItem('categorias_local_admin', JSON.stringify(categorias));
+            localStorage.setItem('productos_bijouterie_admin', JSON.stringify(productos));
+            localStorage.setItem('categorias_bijouterie_admin', JSON.stringify(categorias));
         }
 
         // =================================================================
@@ -1327,7 +1327,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // 6. NAVEGACIÓN
         // =================================================================
         async function mostrarPestana(pestana, event) {
-            const productosGuardados = localStorage.getItem('productos_local_admin');
+            const productosGuardados = localStorage.getItem('productos_bijouterie_admin');
             if (productosGuardados) {
                 productos = JSON.parse(productosGuardados);
             } else {

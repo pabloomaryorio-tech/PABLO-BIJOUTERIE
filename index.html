@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PY.ELECTRONICA - CATALOGO ONLINE</title>
+    <title>PY.ACCESORIOS Y MODA - CATALOGO ONLINE</title>
     
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     
@@ -649,7 +649,7 @@ let esDuenioAutenticado = urlParams.has('appsfogel') && urlParams.get('appsfogel
         // =================================================================
         let productos = [];
         let categorias = [];
-        let carrito = JSON.parse(localStorage.getItem('carritoPY')) || [];
+        let carrito = JSON.parse(localStorage.getItem('carritoPYmoda')) || [];
         const CLAVE_ADMIN = "MM2025";
         const TELEFONO_WHATSAPP = "5492478422323"; 
 
@@ -991,7 +991,7 @@ let esDuenioAutenticado = urlParams.has('appsfogel') && urlParams.get('appsfogel
         };
 
         const guardarCarrito = () => {
-            localStorage.setItem('carritoPY', JSON.stringify(carrito));
+            localStorage.setItem('carritoPYmoda', JSON.stringify(carrito));
         };
 
         const actualizarContadorCarrito = () => {

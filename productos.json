@@ -1710,5 +1710,113 @@
     "foto": "https://i.postimg.cc/dt5R2XTj/606ad440-36b3-4082-aa13-53747f52efee.jpg",
     "categoria": "MAQUILLAJES",
     "suspendido": false
+  },
+  {
+    "id": 1796217271583,
+    "nombre": "BILLETERA MUJER DOBLE CIERRE AMAYRA ",
+    "precio": 16500,
+    "foto": "https://i.postimg.cc/XYcs3dK5/2a0f61b2-8ef4-46a0-ab7b-f7a0cfde0ebd.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false,
+    "fechaIngreso": 1796217271583
+  },
+  {
+    "id": 1796217404339,
+    "nombre": "BILLETERA MUJER GRANDE 1 CIERRE ",
+    "precio": 13500,
+    "foto": "https://i.postimg.cc/4yfJLz1t/0ef95678-8c60-4f7f-bf90-37536365fadb.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false,
+    "fechaIngreso": 1796217404339
+  },
+  {
+    "id": 1796217448754,
+    "nombre": "BILLETERA MUJER GRANDE 1 CIERRE LISA ",
+    "precio": 13500,
+    "foto": "https://i.postimg.cc/nLqpndR0/7522fc90-e928-4b11-8a46-d168a067ce77.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false,
+    "fechaIngreso": 1796217448755
+  },
+  {
+    "id": 1796217503802,
+    "nombre": "TIC TAC X 10 GRANDE DE COLOR ",
+    "precio": 1800,
+    "foto": "https://i.postimg.cc/KzZSxm36/d47a801a-4eba-411c-a8bc-13e5f43d940b.jpg",
+    "categoria": "HEBILLAS TICTAC BLISTER",
+    "suspendido": false,
+    "fechaIngreso": 1796217503802
+  },
+  {
+    "id": 1796217551497,
+    "nombre": "TIC TAC METAL COLOR X 10 CON FORMA",
+    "precio": 1800,
+    "foto": "https://i.postimg.cc/636SFzFS/b57e42c5-8b7c-45e5-8605-8054f1a24c36.jpg",
+    "categoria": "HEBILLAS TICTAC BLISTER",
+    "suspendido": false,
+    "fechaIngreso": 1796217551497
+  },
+  {
+    "id": 1796217633549,
+    "nombre": "BROCHE PLASTICO CHICO CORAZON X 6 ",
+    "precio": 1650,
+    "foto": "https://i.postimg.cc/CK7rCkzp/3625197e-54e0-48bd-8d8c-e6886f1fe6ae.jpg",
+    "categoria": "BROCHES",
+    "suspendido": false,
+    "fechaIngreso": 1796217633549
+  },
+  {
+    "id": 1796217699854,
+    "nombre": "SET DE CADENAS CON DIJES Y AROS DORADOS ",
+    "precio": 3000,
+    "foto": "https://i.postimg.cc/jqDK5dFf/c91db2ba-aa66-4250-a2ae-b792895044ff.jpg",
+    "categoria": "ACCESORIOS DE MUJER",
+    "suspendido": false,
+    "fechaIngreso": 1796217699854
+  },
+  {
+    "id": 1796217756933,
+    "nombre": "SET DE CADENA Y AROS DORADOS ",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/zBMsWKcX/5a6a31b8-4117-400b-b070-b479a45cab89.jpg",
+    "categoria": "ACCESORIOS DE MUJER",
+    "suspendido": false,
+    "fechaIngreso": 1796217756933
+  },
+  {
+    "id": 1796217839454,
+    "nombre": "PIERCING OMBLIGO CON DIJE COLGANTE DE STRASS ",
+    "precio": 2500,
+    "foto": "https://i.postimg.cc/W4YCL0jk/e4dcb453-edb1-46c8-8742-7fcc5e1d1319.jpg",
+    "categoria": "PIERCING ",
+    "suspendido": false,
+    "fechaIngreso": 1796217839454
+  },
+  {
+    "id": 1796217928391,
+    "nombre": "AROS ACERO X 12 ARGOLLAS CHICAS CON STRASS ",
+    "precio": 15000,
+    "foto": "https://i.postimg.cc/pXQSVwxg/f7fcc7c0-b133-4e65-9732-bf1aea1baae6.jpg",
+    "categoria": "AROS BLISTER",
+    "suspendido": false,
+    "fechaIngreso": 1796217928391
+  },
+  {
+    "id": 1796218020158,
+    "nombre": "AROS ACERO X 36 PELOTITAS VARIOS TAMAÑOS",
+    "precio": 9000,
+    "foto": "https://i.postimg.cc/wjTwq3wF/42d31097-d916-45e5-9081-5ed16769e8fd.jpg",
+    "categoria": "AROS BLISTER",
+    "suspendido": false,
+    "fechaIngreso": 1796218020158
+  },
+  {
+    "id": 1796218085895,
+    "nombre": "AROS ACERO X 12 ARGOLLAS CON CRUZ NEGROS ",
+    "precio": 16500,
+    "foto": "https://i.postimg.cc/h4LsVVwk/ec4b631d-9703-471b-9052-c9aa4be2f26f.jpg",
+    "categoria": "AROS BLISTER",
+    "suspendido": false,
+    "fechaIngreso": 1796218085895
   }
 ]

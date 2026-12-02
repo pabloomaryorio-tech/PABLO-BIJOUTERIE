@@ -1818,5 +1818,104 @@
     "categoria": "AROS BLISTER",
     "suspendido": false,
     "fechaIngreso": 1796218085895
+  },
+  {
+    "id": 1796225921466,
+    "nombre": "VINCHAS PLASTICAS CON DIENTES ",
+    "precio": 950,
+    "foto": "https://i.postimg.cc/MTC67vsF/1822d55a-d67a-4c4f-9c5b-158fe6872110.jpg",
+    "categoria": "VINCHAS",
+    "suspendido": false,
+    "fechaIngreso": 1796225921466
+  },
+  {
+    "id": 1796225973662,
+    "nombre": "DELINEADORES PARA BOCA ",
+    "precio": 1000,
+    "foto": "https://i.postimg.cc/xjLnrjpf/54df6a0e-556e-48fd-855f-2edb561955d0.jpg",
+    "categoria": "BELLEZA ",
+    "suspendido": false,
+    "fechaIngreso": 1796225973662
+  },
+  {
+    "id": 1796226024542,
+    "nombre": "COLITAS MOÑO X 2 X 10 ",
+    "precio": 9000,
+    "foto": "https://i.postimg.cc/pX2NgfnJ/ddd6206d-f8bb-4cf7-bd42-eb14b7e2ef8a.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false,
+    "fechaIngreso": 1796226024542
+  },
+  {
+    "id": 1796226124839,
+    "nombre": "COLITAS COLOR X 2 X 10 CON DIJES VARIOS",
+    "precio": 10000,
+    "foto": "https://i.postimg.cc/SK9tXRMT/be72f894-bd57-4e24-8ce6-871bada13246.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false,
+    "fechaIngreso": 1796226124839
+  },
+  {
+    "id": 1796226193798,
+    "nombre": "COLITAS MOÑO CON BRILLO X 12 ",
+    "precio": 9500,
+    "foto": "https://i.postimg.cc/6qPdLLsZ/e35d579f-fcfb-4314-ba99-6c22a9c18ee0.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false,
+    "fechaIngreso": 1796226193798
+  },
+  {
+    "id": 1796226242454,
+    "nombre": "COLITAS CORAZON ACRILICO X 2 X 10 ",
+    "precio": 15000,
+    "foto": "https://i.postimg.cc/0yRSkNPW/ab6e1d64-4fcc-4d6d-b238-be1d2d7b0471.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false,
+    "fechaIngreso": 1796226242454
+  },
+  {
+    "id": 1796226371414,
+    "nombre": "COLITAS X 2 X 10 CON DIJES CORAZON , REDONDO Y CUADRADOS",
+    "precio": 10500,
+    "foto": "https://i.postimg.cc/CMnHSXbq/52675ce9-9c35-4782-927a-d6dd78b47bee.jpg",
+    "categoria": "COLITAS",
+    "suspendido": false,
+    "fechaIngreso": 1796226371414
+  },
+  {
+    "id": 1796226422990,
+    "nombre": "CADENITAS PLATEADAS CON DIJES VARIOS ",
+    "precio": 2000,
+    "foto": "https://i.postimg.cc/YSJ03njc/687c1e1a-7ad8-44aa-a3f4-c879fcf78e80.jpg",
+    "categoria": "ACCESORIOS DE MUJER",
+    "suspendido": false,
+    "fechaIngreso": 1796226422990
+  },
+  {
+    "id": 1796226461469,
+    "nombre": "CADENITAS PLATEADAS CON DIJES ",
+    "precio": 1800,
+    "foto": "https://i.postimg.cc/jdgscgkP/d2b63297-7a39-4c4a-9bc3-cdcd57f18156.jpg",
+    "categoria": "ACCESORIOS DE MUJER",
+    "suspendido": false,
+    "fechaIngreso": 1796226461469
+  },
+  {
+    "id": 1796226539806,
+    "nombre": "BILLETERA MUJER MEDIANA CON TAPA Y CIERRE ",
+    "precio": 14000,
+    "foto": "https://i.postimg.cc/PqGnVBbq/abe1ba71-cbae-4d15-a617-f9f7785b5d5e.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false,
+    "fechaIngreso": 1796226539806
+  },
+  {
+    "id": 1796226598902,
+    "nombre": "BILLETERA MUJER DOBLE CIERRE GRANDE LISA  NEGRA",
+    "precio": 16500,
+    "foto": "https://i.postimg.cc/fTJ4zwBJ/0bc7d698-b308-4504-b9ed-aef9e6a70454.jpg",
+    "categoria": "BILLETERAS MUJER ",
+    "suspendido": false,
+    "fechaIngreso": 1796226598902
   }
 ]

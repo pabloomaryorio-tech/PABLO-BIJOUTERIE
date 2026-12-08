@@ -10,26 +10,29 @@
   {
     "id": 1773233964103,
     "nombre": "RELOJ DIGITAL ",
-    "precio": 8000,
+    "precio": 8500,
     "foto": "https://i.postimg.cc/tJ8tYRpL/unnamed-(33).jpg",
     "categoria": "RELOJES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796739800467
   },
   {
     "id": 1773234030296,
     "nombre": "RELOJ  MALLA METAL ",
-    "precio": 9000,
+    "precio": 9500,
     "foto": "https://i.postimg.cc/3x11ZTZz/unnamed-(32).jpg",
     "categoria": "RELOJES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796739811467
   },
   {
     "id": 1773234090351,
     "nombre": "RELOJ COMUN ",
-    "precio": 7000,
+    "precio": 7500,
     "foto": "https://i.postimg.cc/ydZ024Fv/unnamed-(31).jpg",
     "categoria": "RELOJES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796739836883
   },
   {
     "id": 1773234170388,
@@ -421,7 +424,7 @@
     "precio": 700,
     "foto": "https://i.postimg.cc/yWCz9Y33/caja-alicate-unas.jpg",
     "categoria": "BELLEZA ",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1773254942658,
@@ -554,18 +557,20 @@
   {
     "id": 1773257439756,
     "nombre": "HILOS DE COSER X 12",
-    "precio": 4500,
+    "precio": 4900,
     "foto": "https://i.postimg.cc/v8x7QLbM/38e1402f-d010-4edf-8dfe-c598e4ccaed7.png",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796739710719
   },
   {
     "id": 1773257465004,
     "nombre": "RELOJES MUJER ",
-    "precio": 7000,
+    "precio": 7500,
     "foto": "https://i.postimg.cc/X7ww5jrQ/8a4aee54-04f8-4882-9ed8-6f476d5e2a6a.png",
     "categoria": "RELOJES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796739848627
   },
   {
     "id": 1773257508844,
